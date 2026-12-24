@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Miles
 
-<!--
-**Mohajjar/Mohajjar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer and technical support, working remotely.
 
-Here are some ideas to get you started:
+**What I've built**
+• Ordra: a restaurant platform with QR menus, inventory and billing, live in 4+ venues. https://ordra.net
+• Sweet Africa Global: a booking system with Stripe payments, a mobile app and a staff training academy for a US cleaning company.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I work with**
+JavaScript, TypeScript, React, Next.js, React Native, Node.js, Firebase, Stripe, Shopify
+
+**See my work**
+https://mohajjar-portfolio.web.app
+
+My repositories are private because they hold client code. Happy to walk you through any of it on a call.
